@@ -1,0 +1,44 @@
+{
+  "movies": [
+    {
+      "id": 1,
+      "title": "Inception",
+      "time": "148",
+      "genres": ["Action", "Sci-Fi", "Thriller"]
+    },
+    {
+      "id": 2,
+      "title": "Interstellar",
+      "time": "169",
+      "genres": ["Adventure", "Drama", "Sci-Fi"]
+    },
+    {
+      "id": 3,
+      "title": "The Dark Knight",
+      "time": "152",
+      "genres": ["Action", "Crime", "Drama"]
+    }
+  ],
+
+  "directors": [
+    {
+      "name": "Christopher Nolan",
+      "movies": ["Inception", "Interstellar", "The Dark Knight"]
+    },
+    {
+      "name": "Steven Spielberg",
+      "movies": ["E.T.", "Jaws", "Jurassic Park"]
+    }
+  ],
+
+  "actors": [
+    {
+      "name": "Leonardo DiCaprio",
+      "movies": ["Inception", "The Revenant", "Titanic"]
+    },
+    {
+      "name": "Matthew McConaughey",
+      "movies": ["Interstellar", "Dallas Buyers Club", "The Gentlemen"]
+    }
+  ]
+}
